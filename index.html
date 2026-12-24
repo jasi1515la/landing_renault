@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tu Renault 0 km con asesoría personal</title>
+<meta name="claude:search" content="Página de aterrizaje corta y vendedora, en español, para un asesor que vende carros Renault nuevos en Colombia. El visitante ve los modelos con una frase cada uno y escribe al asesor por WhatsApp para cotizar o pedir crédito, con botones de WhatsApp repetidos y uno flotante. Diseño de afiche con un carro ilustrado al atardecer, azul petróleo y coral.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f6f8f9,#0d1417);--card:light-dark(#ffffff,#152126);--ink:light-dark(#0f1d23,#e8eff1);--soft:light-dark(#4a5d65,#a6b8bf);
+--deep:#0f3b4a;--deep2:#0a2c38;--acc:#ff5a3c;--wa:#25d366;--line:light-dark(#dde5e8,#24363d);--chip:light-dark(#e7f0f2,#1c2d33)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Sora,Inter,sans-serif;line-height:1.05;margin:0}
+h1{font-size:clamp(36px,6vw,58px);font-weight:800}h2{font-size:clamp(28px,4.2vw,42px)}h3{font-size:20px}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:14px 26px;border-radius:999px;font:700 17px Inter,sans-serif;text-decoration:none;border:0;cursor:pointer;background:var(--acc);color:#fff;box-shadow:0 8px 22px rgba(255,90,60,.35)}
+.btn svg{width:22px;height:22px;flex:none}
+.btn.sm{min-height:46px;padding:10px 18px;font-size:15px;box-shadow:none;width:100%}
+a:focus-visible,.btn:focus-visible{outline:3px solid #ffd2b8;outline-offset:3px}
+.hero{background:var(--deep);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:30px;align-items:center;padding-block:44px}
+.hero .lead{font-size:19px;color:#d7e8ee;margin:18px 0 26px;max-width:30em}
+.hero .who{margin-top:18px;font-size:14px;color:#a9c7d1}
+.hero svg.pic{width:100%;height:auto;display:block}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr);padding-block:24px 36px}.hero svg.pic{order:-1;max-height:260px}}
+.perks{background:var(--deep2);color:#e2eef2}
+.perks .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px;padding-block:20px}
+.perks div{display:flex;gap:12px;align-items:center;font:600 16px Inter}
+.perks b{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--acc);color:#fff;font:700 16px Sora}
+section{padding-block:56px}
+.head{text-align:center;max-width:40em;margin:0 auto 28px}
+.head p{color:var(--soft);margin-top:10px;font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:16px}
+.car{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px;display:flex;flex-direction:column;gap:10px}
+.car .art{background:var(--chip);border-radius:14px;padding:10px 6px 4px}
+.car .art svg{width:100%;height:auto;display:block}
+.tag{align-self:flex-start;font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--chip);color:var(--soft)}
+.car p{font-size:16px;color:var(--soft)}
+.car .btn{margin-top:auto}
+.easy{background:var(--card);border-block:1px solid var(--line)}
+.easy .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px;margin-bottom:28px}
+.easy .row div{padding:22px;border-radius:18px;background:var(--bg);border:1px solid var(--line)}
+.easy .row b{display:block;font:700 34px Sora;color:var(--acc);line-height:1}
+.easy .row h3{margin:10px 0 6px}
+.easy .row p{color:var(--soft);font-size:15px}
+.center{text-align:center}
+.small{font-size:13px;color:var(--soft);margin-top:14px}
+.final{background:var(--acc);color:#fff;text-align:center}
+.final p{font-size:18px;margin:14px auto 24px;max-width:32em}
+.final .btn{background:#fff;color:var(--deep2);box-shadow:0 8px 22px rgba(0,0,0,.18)}
+.final .who{font-size:15px;margin-top:20px;opacity:.95}
+footer{background:var(--deep2);color:#a9c7d1;font-size:13px;padding:24px 0 96px}
+footer p+p{margin-top:6px}
+.float{position:fixed;right:16px;bottom:16px;z-index:9;display:flex;align-items:center;gap:8px;min-height:56px;padding:0 20px 0 16px;border-radius:999px;background:var(--wa);color:#063b1d;font:700 16px Inter;text-decoration:none;box-shadow:0 10px 26px rgba(0,0,0,.28)}
+.float svg{width:26px;height:26px}
+@media(max-width:480px){.float span{display:none}.float{padding:0;width:58px;justify-content:center}}
+</style>
+</head>
+<body>
+
+<header class="hero"><div class="wrap">
+  <div>
+    <h1>Estrena tu Renault 0 km. Yo te ayudo con el crédito.</h1>
+    <p class="lead">Dime qué carro te gusta y te digo cómo llevártelo: cuota inicial, cuota mensual y papeles, todo claro por WhatsApp.</p>
+    <a class="btn wa" data-intent="credito" href="#contacto"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.6-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg>Quiero mi carro nuevo</a>
+    <p class="who" id="heroWho">[Tu nombre] · Asesor comercial · [Concesionario y sede], [Ciudad]</p>
+  </div>
+  <svg class="pic" viewBox="0 0 600 380" role="img" aria-label="Ilustración de un carro SUV en una carretera al atardecer">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#145266"/><stop offset="1" stop-color="#ff9a7a"/></linearGradient>
+    </defs>
+    <rect x="0" y="0" width="600" height="380" rx="24" fill="url(#sky)"/>
+    <circle cx="430" cy="210" r="58" fill="#ffd2b8" opacity=".9"/>
+    <path d="M0 250 L90 180 L160 225 L250 150 L350 230 L430 175 L520 225 L600 190 L600 290 L0 290Z" fill="#0f3b4a" opacity=".85"/>
+    <path d="M0 270 Q150 240 300 262 T600 255 L600 300 L0 300Z" fill="#0a2c38"/>
+    <rect x="0" y="290" width="600" height="90" fill="#22323a"/>
+    <rect x="0" y="290" width="600" height="6" fill="#33464f"/>
+    <g fill="#ffcf5a"><rect x="30" y="333" width="60" height="6" rx="3"/><rect x="150" y="333" width="60" height="6" rx="3"/><rect x="270" y="333" width="60" height="6" rx="3"/><rect x="390" y="333" width="60" height="6" rx="3"/><rect x="510" y="333" width="60" height="6" rx="3"/></g>
+    <g transform="translate(120 196)">
+      <ellipse cx="180" cy="122" rx="178" ry="10" fill="#000" opacity=".3"/>
+      <path d="M18 92 Q14 62 40 56 L96 48 L142 16 Q152 9 168 9 L268 9 Q286 9 298 20 L332 52 L350 58 Q368 64 366 88 L364 104 Q362 112 352 112 L24 112 Q16 112 16 104Z" fill="#ff5a3c"/>
+      <path d="M150 22 L262 22 Q276 22 284 30 L310 54 L118 54Z" fill="#cfe7ef"/>
+      <path d="M204 22 L208 54" stroke="#ff5a3c" stroke-width="7"/>
+      <path d="M30 80 L366 80" stroke="#d9452b" stroke-width="3"/>
+      <rect x="330" y="66" width="28" height="9" rx="4" fill="#fff5d6"/>
+      <rect x="22" y="68" width="18" height="8" rx="3" fill="#ffb0a2"/>
+      <path d="M150 54 L150 104 M248 54 L248 104" stroke="#d9452b" stroke-width="2.5"/>
+      <rect x="180" y="62" width="18" height="4" rx="2" fill="#7a1f10"/><rect x="276" y="62" width="18" height="4" rx="2" fill="#7a1f10"/>
+      <g><circle cx="88" cy="110" r="30" fill="#151d21"/><circle cx="88" cy="110" r="15" fill="#9fb4bc"/><circle cx="88" cy="110" r="5" fill="#151d21"/></g>
+      <g><circle cx="292" cy="110" r="30" fill="#151d21"/><circle cx="292" cy="110" r="15" fill="#9fb4bc"/><circle cx="292" cy="110" r="5" fill="#151d21"/></g>
+    </g>
+  </svg>
+</div></header>
+
+<div class="perks"><div class="wrap">
+  <div><b>1</b>Carros nuevos, 0 kilómetros</div>
+  <div><b>2</b>Eléctricos, híbridos y a gasolina</div>
+  <div><b>3</b>Te acompaño hasta la entrega</div>
+</div></div>
+
+<section id="modelos"><div class="wrap">
+  <div class="head"><h2>¿Cuál te imaginas en tu garaje?</h2><p>Toca el que te guste y escríbeme. Te cuento versiones, colores y cómo pagarlo.</p></div>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<section class="easy"><div class="wrap">
+  <div class="head"><h2>Sacar tu carro a crédito es más fácil de lo que crees</h2></div>
+  <div class="row">
+    <div><b>1</b><h3>Me escribes</h3><p>El carro que te gusta y cuánto quieres pagar al mes.</p></div>
+    <div><b>2</b><h3>Revisamos opciones</h3><p>Te digo qué financiación hay y qué papeles necesitas.</p></div>
+    <div><b>3</b><h3>Lo estrenas</h3><p>Con tu crédito aprobado, cerramos y sales manejando.</p></div>
+  </div>
+  <p class="center"><a class="btn wa" data-intent="credito" href="#contacto"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.6-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg>Pregúntame por tu crédito</a></p>
+  <p class="small center">Sin compromiso. La aprobación del crédito depende de la entidad financiera.</p>
+</div></section>
+
+<section id="contacto" class="final"><div class="wrap">
+  <h2>Tu próximo carro está a un mensaje</h2>
+  <p>Escríbeme ahora y empecemos. Respondo personalmente.</p>
+  <a class="btn wa" href="#contacto"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.6-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg>Escribir por WhatsApp</a>
+  <p class="who" id="finalWho">[Tu nombre] · WhatsApp [Tu WhatsApp] · [Concesionario y sede], [Ciudad] · [Horario de atención]</p>
+</div></section>
+
+<footer><div class="wrap">
+  <p>Página personal de asesoría comercial. No es el sitio oficial de Renault. Imágenes ilustrativas.</p>
+  <p>Versiones, equipamiento, precios y disponibilidad sujetos a cambios. Crédito sujeto a estudio y aprobación de la entidad financiera.</p>
+</div></footer>
+
+<a class="float wa" href="#contacto" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.6-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg><span>WhatsApp</span></a>
+
+<script>
+{
+// Datos del asesor: reemplaza estos valores. whatsapp va con indicativo y sin espacios, por ejemplo 573001234567.
+const CONFIG = {
+  nombre: "[Tu nombre]",
+  whatsapp: "",
+  concesionario: "[Concesionario y sede]",
+  ciudad: "[Ciudad]",
+  horario: "[Horario de atención]"
+};
+
+const cars = [
+  {n:"Kwid E-Tech", t:"100% eléctrico", shape:0, c:"#2f7f6f", l:"Olvídate de la gasolina: hasta 298 km de autonomía en ciudad."},
+  {n:"Kwid", t:"Gasolina", shape:0, c:"#ff5a3c", l:"Tu primer carro nuevo, fácil de parquear y de mantener."},
+  {n:"Logan", t:"Gasolina", shape:1, c:"#5b6b73", l:"Sedán amplio, con baúl grande, para el trabajo y la familia."},
+  {n:"Stepway", t:"Gasolina", shape:2, c:"#c8442c", l:"Más altura y estilo aventurero para la ciudad y el destapado."},
+  {n:"Duster", t:"Gasolina", shape:3, c:"#0f3b4a", l:"La SUV hecha en Colombia que conoce nuestras carreteras."},
+  {n:"Duster Hybrid E-Tech 4x4", t:"Híbrida", shape:3, c:"#2f7f6f", l:"150 hp, tracción 4x4 y menos consumo para tus viajes."},
+  {n:"Koleos", t:"Híbrida o 4x4", shape:4, c:"#5b6b73", l:"SUV grande con tres pantallas de 12,3\" y sillas ventiladas."},
+  {n:"Filante", t:"Full híbrida", shape:4, c:"#0a2c38", l:"Lo más alto de la gama: 250 hp, lujo y silencio."}
+];
+
+const shapes = [
+  "M30 66 Q28 50 44 46 L70 42 L92 22 Q98 17 108 17 L150 17 Q160 17 166 25 L182 44 Q196 48 196 62 L196 70 Q196 74 190 74 L34 74 Q30 74 30 70Z|M98 26 L148 26 Q156 26 160 32 L172 44 L84 44Z|64|160",
+  "M14 64 Q12 52 26 48 L62 44 L88 24 Q94 19 104 19 L150 19 Q160 19 168 26 L190 44 L212 48 Q224 52 222 64 L222 70 Q222 74 216 74 L20 74 Q14 74 14 70Z|M94 28 L148 28 Q156 28 162 34 L174 44 L80 44Z|56|186",
+  "M22 64 Q20 46 36 42 L66 38 L88 18 Q94 13 104 13 L158 13 Q168 13 174 21 L192 40 Q208 44 208 60 L208 70 Q208 74 202 74 L28 74 Q22 74 22 70Z|M96 22 L156 22 Q164 22 168 28 L180 40 L80 40Z|60|172",
+  "M16 66 Q12 44 32 40 L62 36 L84 12 Q90 7 100 7 L166 7 Q178 7 184 15 L202 36 L212 38 Q226 42 224 60 L224 70 Q224 76 216 76 L22 76 Q16 76 16 70Z|M92 16 L164 16 Q172 16 176 22 L190 36 L76 36Z|58|186",
+  "M8 66 Q6 44 26 40 L60 36 L82 14 Q88 9 100 9 L184 9 Q196 9 204 17 L222 36 L232 38 Q246 42 244 62 L244 70 Q244 76 236 76 L14 76 Q8 76 8 70Z|M90 18 L182 18 Q190 18 196 24 L210 36 L74 36Z|56|200"
+];
+const art = (i,c) => {
+  const [b,w,x1,x2] = shapes[i].split("|");
+  return `<svg viewBox="0 0 252 100" aria-hidden="true"><ellipse cx="126" cy="90" rx="118" ry="5" fill="#000" opacity=".15"/><path d="${b}" fill="${c}"/><path d="${w}" fill="#cfe7ef"/>${[x1,x2].map(x=>`<circle cx="${x}" cy="76" r="15" fill="#151d21"/><circle cx="${x}" cy="76" r="7" fill="#9fb4bc"/>`).join("")}</svg>`;
+};
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const waIcon = document.querySelector(".float svg").outerHTML;
+
+document.getElementById("grid").innerHTML = cars.map(c=>`
+  <article class="car">
+    <div class="art">${art(c.shape, c.c)}</div>
+    <span class="tag">${esc(c.t)}</span>
+    <h3>${esc(c.n)}</h3>
+    <p>${esc(c.l)}</p>
+    <a class="btn sm wa" data-model="${esc(c.n)}" href="#contacto">${waIcon}Lo quiero</a>
+  </article>`).join("");
+
+const set = (id, v) => { const el = document.getElementById(id); if (el) el.textContent = v; };
+const num = CONFIG.whatsapp.replace(/\D/g, "");
+const waTxt = num ? "+" + num : "[Tu WhatsApp]";
+set("heroWho", `${CONFIG.nombre} · Asesor comercial · ${CONFIG.concesionario}, ${CONFIG.ciudad}`);
+set("finalWho", `${CONFIG.nombre} · WhatsApp ${waTxt} · ${CONFIG.concesionario}, ${CONFIG.ciudad} · ${CONFIG.horario}`);
+if (num) {
+  document.querySelectorAll("a.wa").forEach(a => {
+    const m = a.dataset.model, intent = a.dataset.intent;
+    let txt = "Hola, vi tu anuncio y quiero información sobre un carro nuevo.";
+    if (m) txt = `Hola, vi tu anuncio y quiero el ${m}. ¿Me das precio y opciones de pago?`;
+    else if (intent === "credito") txt = "Hola, vi tu anuncio y quiero saber cómo sacar mi carro nuevo a crédito.";
+    a.href = `https://wa.me/${num}?text=${encodeURIComponent(txt)}`;
+    a.target = "_blank"; a.rel = "noopener";
+  });
+}
+}
+</script>
+</body>
+</html>
