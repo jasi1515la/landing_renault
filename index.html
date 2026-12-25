@@ -203,7 +203,7 @@ const cars = [
   {n:"Duster Hybrid E-Tech 4x4", img:"img/duster-hibrida-frente-lado-sala.webp", href:"#duster-hibrida", pos:"50% 65%", t:"Híbrida", shape:3, c:"#2f7f6f", l:"150 hp, tracción 4x4 y menos consumo para tus viajes."},
   {n:"Arkana E-Tech Hybrid", img:"img/arkana/arkana-03.webp", href:"#arkana", pos:"50% 60%", t:"Híbrida", shape:2, c:"#9ea3a8", l:"SUV coupé deportiva de 140 hp, en cinco colores."},
   {n:"Koleos", img:"img/koleos/koleos-16.webp", href:"#koleos", pos:"60% 70%", t:"Híbrida o 4x4", shape:4, c:"#5b6b73", l:"SUV grande con tres pantallas de 12,3\" y sillas ventiladas."},
-  {n:"Filante", t:"Full híbrida", shape:4, c:"#0a2c38", l:"Lo más alto de la gama: 250 hp, lujo y silencio."}
+  {n:"Filante", img:"img/filante/filante-02.webp", href:"#filante", pos:"50% 55%", t:"Full híbrida", shape:4, c:"#0a2c38", l:"Lo más alto de la gama: 250 hp, lujo y silencio."}
 ];
 
 const shapes = [
@@ -314,7 +314,9 @@ const gals = [
     {n:"Gris", c:"#7d838a", f:G("stepway","stepway",["15","11","02","04"])},
     {n:"Plata", c:"#c4c8cc", f:G("stepway","stepway",["12"])},
     {n:"Blanco", c:"#f2f3f4", f:G("stepway","stepway",["03","01"])},
-    {n:"Por dentro", c:"#2b2b2b", int:1, f:G("stepway","stepway",["13","09"])}]}
+    {n:"Por dentro", c:"#2b2b2b", int:1, f:G("stepway","stepway",["13","09"])}]},
+  {id:"filante", at:"galMore", alt:true, h:"Filante: lo más alto de la gama Renault", p:"Full híbrida, con diseño de otro nivel. Fotos reales del lanzamiento en Caribe Motor.", m:"Filante", btn:"Quiero conocer el Filante", g:[
+    {n:"Por fuera", c:"#2f4a4a", int:1, f:G("filante","filante",["02","01"])}]}
 ];
 gals.forEach(S => {
   const sec = document.createElement("section");
