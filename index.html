@@ -105,7 +105,7 @@ footer p+p{margin-top:6px}
     <a class="t t1" href="#duster-hibrida"><img src="img/duster-hibrida-frente-sala.webp" alt="Renault Duster Hybrid E-Tech 4x4 verde de frente en la sala" fetchpriority="high"><span>Duster Hybrid E-Tech 4x4</span></a>
     <a class="t t2" href="#arkana"><img src="img/arkana/arkana-03.webp" alt="Renault Arkana E-Tech Hybrid roja en la sala"><span>Arkana E-Tech Hybrid</span></a>
     <a class="t t3" href="#koleos"><img src="img/koleos/koleos-16.webp" alt="Renault Koleos Full Hybrid E-Tech gris mate"><span>Koleos</span></a>
-    <a class="t t4" href="#megane"><img src="img/megane/megane-03.webp" alt="Renault Megane E-Tech eléctrico gris de lado"><span>Megane E-Tech eléctrico</span></a>
+    <a class="t t4" href="#oroch"><img src="img/oroch/oroch-02.webp" alt="Renault Oroch Outsider 4x4 gris en la sala"><span>Oroch Outsider 4x4</span></a>
   </div>
 </div></header>
 
@@ -119,6 +119,8 @@ footer p+p{margin-top:6px}
   <div class="head"><h2>¿Cuál te imaginas en tu garaje?</h2><p>Toca el que te guste y escríbeme. Te cuento versiones, colores y cómo pagarlo, y agendamos tu cita.</p></div>
   <div class="grid" id="grid"></div>
 </div></section>
+
+<div id="galTop"></div>
 
 <section class="gal ark" id="duster-hibrida"><div class="wrap">
   <div class="head"><h2>Duster Hybrid E-Tech 4x4: elige tu color</h2><p>150 hp, tracción 4x4 y menos consumo. Fotos reales tomadas en el concesionario.</p></div>
@@ -150,6 +152,8 @@ footer p+p{margin-top:6px}
   <div class="strip" id="megStrip"></div>
   <p class="center" style="margin-top:22px"><a class="btn wa" data-model="Megane E-Tech eléctrico" href="#contacto"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.6-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg>Quiero el Megane E-Tech</a></p>
 </div></section>
+
+<div id="galMore"></div>
 
 <section class="easy"><div class="wrap">
   <div class="head"><h2>Sacar tu carro a crédito es más fácil de lo que crees</h2></div>
@@ -188,12 +192,14 @@ const CONFIG = {
 };
 
 const cars = [
-  {n:"Kwid E-Tech", t:"100% eléctrico", shape:0, c:"#2f7f6f", l:"Olvídate de la gasolina: hasta 298 km de autonomía en ciudad."},
+  {n:"Oroch Outsider 4x4", img:"img/oroch/oroch-02.webp", href:"#oroch", pos:"50% 60%", t:"Pick-up 4x4", shape:3, c:"#7d838a", l:"Motor 1.3 turbo de 154 hp, caja de 6 y tracción 4x4."},
+  {n:"Kwid E-Tech", img:"img/kwid-etech/kwid-etech-07.webp", href:"#kwid-etech", pos:"50% 62%", t:"100% eléctrico", shape:0, c:"#2f7f6f", l:"Olvídate de la gasolina: hasta 298 km de autonomía en ciudad."},
   {n:"Megane E-Tech", img:"img/megane/megane-04.webp", href:"#megane", pos:"50% 55%", t:"100% eléctrico", shape:2, c:"#8a9097", l:"Eléctrico, silencioso y con cabina de dos pantallas."},
-  {n:"Kwid", t:"Gasolina", shape:0, c:"#ff5a3c", l:"Tu primer carro nuevo, fácil de parquear y de mantener."},
-  {n:"Logan", t:"Gasolina", shape:1, c:"#5b6b73", l:"Sedán amplio, con baúl grande, para el trabajo y la familia."},
-  {n:"Stepway", t:"Gasolina", shape:2, c:"#c8442c", l:"Más altura y estilo aventurero para la ciudad y el destapado."},
-  {n:"Duster", img:"img/duster/duster-iconic-02.webp", pos:"40% 60%", t:"Gasolina", shape:3, c:"#0f3b4a", l:"La SUV hecha en Colombia que conoce nuestras carreteras."},
+  {n:"Kwid Outsider", img:"img/kwid/kwid-04.webp", href:"#kwid", pos:"50% 60%", t:"Gasolina", shape:0, c:"#ff5a3c", l:"Tu primer carro nuevo, fácil de parquear y de mantener."},
+  {n:"Logan", img:"img/logan/logan-10.webp", href:"#logan", pos:"50% 62%", t:"Gasolina", shape:1, c:"#5b6b73", l:"Sedán amplio, con baúl grande, para el trabajo y la familia."},
+  {n:"Stepway", img:"img/stepway/stepway-15.webp", href:"#stepway", pos:"50% 60%", t:"Gasolina", shape:2, c:"#c8442c", l:"Más altura y estilo aventurero para la ciudad y el destapado."},
+  {n:"Kardian", img:"img/kardian/kardian-04.webp", href:"#kardian", pos:"50% 60%", t:"Gasolina", shape:2, c:"#9ea3a8", l:"SUV compacta con motor 1.0 turbo y caja automática EDC en la Iconic."},
+  {n:"Duster Iconic", img:"img/duster-iconic/duster-iconic-12.webp", href:"#duster-iconic", pos:"50% 62%", t:"Gasolina", shape:3, c:"#0f3b4a", l:"La SUV hecha en Colombia que conoce nuestras carreteras."},
   {n:"Duster Hybrid E-Tech 4x4", img:"img/duster-hibrida-frente-lado-sala.webp", href:"#duster-hibrida", pos:"50% 65%", t:"Híbrida", shape:3, c:"#2f7f6f", l:"150 hp, tracción 4x4 y menos consumo para tus viajes."},
   {n:"Arkana E-Tech Hybrid", img:"img/arkana/arkana-03.webp", href:"#arkana", pos:"50% 60%", t:"Híbrida", shape:2, c:"#9ea3a8", l:"SUV coupé deportiva de 140 hp, en cinco colores."},
   {n:"Koleos", img:"img/koleos/koleos-16.webp", href:"#koleos", pos:"60% 70%", t:"Híbrida o 4x4", shape:4, c:"#5b6b73", l:"SUV grande con tres pantallas de 12,3\" y sillas ventiladas."},
@@ -224,7 +230,7 @@ document.getElementById("grid").innerHTML = [...cars].sort((a,b)=>(b.img?1:0)-(a
   </article>`).join("");
 
 
-const dus = [{"n": "Verde Cedro", "c": "#4f6b63", "f": [["frente-sala", "de frente"], ["frente-lado-sala", "de tres cuartos"], ["lateral-sala", "de lado"], ["13", "por detrás"]]}, {"n": "Gris Austral", "c": "#6e7378", "f": [["frente-caribe-motor", "de frente, frente a Caribe Motor"], ["08", "por detrás"], ["09", "con el baúl abierto"]]}, {"n": "Beige Arena", "c": "#c9bfae", "f": [["10", "de lado"]]}];
+const dus = [{"n": "Verde Cedro", "c": "#4f6b63", "f": [["frente-sala", "de frente"], ["frente-lado-sala", "de tres cuartos"], ["lateral-sala", "de lado"], ["13", "por detrás"]]}, {"n": "Gris Austral", "c": "#6e7378", "f": [["frente-caribe-motor", "de frente, frente a Caribe Motor"], ["08", "por detrás"], ["09", "con el baúl abierto"]]}, {"n": "Beige Arena", "c": "#c9bfae", "f": [["10", "de lado"], ["17", "de frente"], ["19", "de lado"], ["16", "por detrás"], ["20", "de tres cuartos por detrás"]]}];
 const dusSw = document.getElementById("dusSw"), dusStrip = document.getElementById("dusStrip"), dusBtn = document.getElementById("dusBtn");
 dusSw.innerHTML = dus.map((g,i)=>`<button type="button" data-i="${i}" aria-pressed="${i===0}"><i style="background:${g.c}"></i>${esc(g.n)}</button>`).join("");
 const showDus = i => {
@@ -277,6 +283,57 @@ const showMeg = i => {
 };
 megSw.addEventListener("click", e => { const b = e.target.closest("button"); if (b) showMeg(+b.dataset.i); });
 showMeg(0);
+
+// Galerías de los modelos nuevos (Oroch, Kwid, Duster Iconic, Kardian, Logan, Stepway)
+const WA_SVG = document.querySelector("a.float svg").outerHTML;
+const G = (dir, n, list) => list.map(x => `img/${dir}/${n}-${x}.webp`);
+const gals = [
+  {id:"oroch", at:"galTop", alt:true, h:"Oroch Outsider 4x4: la pick-up que trabaja y pasea", p:"Motor 1.3 TCe turbo de 154 hp, caja manual de 6 y tracción 4x4. Fotos reales en el concesionario.", m:"Renault Oroch Outsider 4x4", btn:"Quiero la Oroch", g:[
+    {n:"Gris", c:"#8a9097", f:G("oroch","oroch",["02","04","05","01","03"])},
+    {n:"Blanco", c:"#f2f3f4", f:G("oroch","oroch",["09"])},
+    {n:"Por dentro", c:"#2b2b2b", int:1, f:G("oroch","oroch",["07","08","06"])}]},
+  {id:"kwid-etech", at:"galMore", alt:true, h:"Kwid E-Tech 100% eléctrico: elige tu color", p:"Hasta 298 km de autonomía en ciudad y carga rápida. Fotos reales en la sala.", m:"Kwid E-Tech eléctrico", btn:"Quiero el Kwid E-Tech", g:[
+    {n:"Gris Liquen", c:"#8a9a8c", f:G("kwid-etech","kwid-etech",["07","05","06","10"])},
+    {n:"Blanco Ópalo", c:"#f2f3f4", f:G("kwid-etech","kwid-etech",["09","11","01"])},
+    {n:"Rojo Toscana", c:"#d8402e", f:G("kwid-etech","kwid-etech",["08","02"])},
+    {n:"Por dentro", c:"#2b2b2b", int:1, f:G("kwid-etech","kwid-etech",["03"])}]},
+  {id:"kwid", at:"galMore", h:"Nuevo Kwid Outsider", p:"Estilo aventurero con techo negro, detalles Outsider y caja mecánica. Fotos reales.", m:"Kwid Outsider", btn:"Quiero el Kwid", g:[
+    {n:"Por fuera", c:"#b9bec3", f:G("kwid","kwid",["04","10","09","03","02"])},
+    {n:"Por dentro", c:"#2b2b2b", int:1, f:G("kwid","kwid",["07","12","05","06","08","01","11"])}]},
+  {id:"duster-iconic", at:"galMore", alt:true, h:"Duster Iconic", p:"La Duster de siempre con detalles Iconic: rines negros y toques naranja. Fotos reales en la sala.", m:"Duster Iconic", btn:"Quiero la Duster Iconic", g:[
+    {n:"Por fuera", c:"#b9bec3", f:G("duster-iconic","duster-iconic",["12","08","09","10","11","01","02"])},
+    {n:"Detalles", c:"#e0682b", int:1, f:G("duster-iconic","duster-iconic",["07","05","06","04"])},
+    {n:"Por dentro", c:"#2b2b2b", int:1, f:G("duster-iconic","duster-iconic",["03"])}]},
+  {id:"kardian", at:"galMore", h:"Kardian: la SUV compacta con estilo", p:"Versiones Evolution e Iconic; la Iconic trae motor 1.0 turbo y caja automática EDC. Fotos reales en la sala.", m:"Kardian", btn:"Quiero la Kardian", g:[
+    {n:"Blanco", c:"#f2f3f4", f:G("kardian","kardian",["04","05","06"])},
+    {n:"Detalles", c:"#2b2b2b", int:1, f:G("kardian","kardian",["01"])}]},
+  {id:"logan", at:"galMore", alt:true, h:"Logan: el sedán amplio de siempre", p:"Espacio para la familia y un baúl grande para el trabajo. Fotos reales en el concesionario.", m:"Logan", btn:"Quiero el Logan", g:[
+    {n:"Gris", c:"#7d838a", f:G("logan","logan",["10","11","12","09","01"])},
+    {n:"Plata", c:"#c4c8cc", f:G("logan","logan",["02","03"])}]},
+  {id:"stepway", at:"galMore", h:"Stepway: más altura y estilo", p:"Lista para la ciudad y el destapado. Fotos reales en el concesionario.", m:"Stepway", btn:"Quiero la Stepway", g:[
+    {n:"Gris", c:"#7d838a", f:G("stepway","stepway",["15","11","02","04"])},
+    {n:"Plata", c:"#c4c8cc", f:G("stepway","stepway",["12"])},
+    {n:"Blanco", c:"#f2f3f4", f:G("stepway","stepway",["03","01"])},
+    {n:"Por dentro", c:"#2b2b2b", int:1, f:G("stepway","stepway",["13","09"])}]}
+];
+gals.forEach(S => {
+  const sec = document.createElement("section");
+  sec.className = "ark"; sec.id = S.id;
+  if (S.alt) sec.style.cssText = "background:var(--card);border-block:1px solid var(--line)";
+  sec.innerHTML = `<div class="wrap"><div class="head"><h2>${esc(S.h)}</h2><p>${esc(S.p)}</p></div><div class="sw" role="group" aria-label="Colores y fotos: ${esc(S.m)}"></div><div class="strip"></div><p class="center" style="margin-top:22px"><a class="btn wa" data-model="${esc(S.m)}" href="#contacto">${WA_SVG}${esc(S.btn)}</a></p></div>`;
+  document.getElementById(S.at).appendChild(sec);
+  const sw = sec.querySelector(".sw"), strip = sec.querySelector(".strip"), btn = sec.querySelector("a.wa");
+  sw.innerHTML = S.g.map((g,i)=>`<button type="button" data-i="${i}" aria-pressed="${i===0}"><i style="background:${g.c}"></i>${esc(g.n)}</button>`).join("");
+  const show = i => {
+    const g = S.g[i];
+    strip.innerHTML = g.f.map((f,k)=>`<figure><img src="${f}" alt="Renault ${esc(S.m)}, ${esc(g.n.toLowerCase())}, foto ${k+1}" loading="lazy" decoding="async"><figcaption>${esc(g.n)}</figcaption></figure>`).join("");
+    strip.scrollTo({left:0});
+    btn.dataset.model = g.int ? S.m : S.m + " color " + g.n.toLowerCase();
+    sw.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b.dataset.i == i));
+  };
+  sw.addEventListener("click", e => { const b = e.target.closest("button"); if (b) { show(+b.dataset.i); setWa(); } });
+  show(0);
+});
 
 const set = (id, v) => { const el = document.getElementById(id); if (el) el.textContent = v; };
 const num = CONFIG.whatsapp.replace(/\D/g, "");
