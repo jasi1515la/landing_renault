@@ -49,6 +49,10 @@ section{padding-block:56px}
 .car{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px;display:flex;flex-direction:column;gap:10px}
 .car .art{background:var(--chip);border-radius:14px;padding:10px 6px 4px}
 .car .art svg{width:100%;height:auto;display:block}
+.car .photo{display:block;position:relative;border-radius:14px;overflow:hidden;aspect-ratio:4/3;background:#0a2c38}
+.car .photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.car a.photo:hover img{transform:scale(1.05)}
+.car a.photo b{position:absolute;right:8px;bottom:8px;font:600 12px Inter,sans-serif;color:#fff;background:rgba(0,0,0,.55);padding:4px 10px;border-radius:999px}
 .tag{align-self:flex-start;font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--chip);color:var(--soft)}
 .car p{font-size:16px;color:var(--soft)}
 .car .btn{margin-top:auto}
@@ -185,14 +189,14 @@ const CONFIG = {
 
 const cars = [
   {n:"Kwid E-Tech", t:"100% eléctrico", shape:0, c:"#2f7f6f", l:"Olvídate de la gasolina: hasta 298 km de autonomía en ciudad."},
-  {n:"Megane E-Tech", t:"100% eléctrico", shape:2, c:"#8a9097", l:"Eléctrico, silencioso y con cabina de dos pantallas."},
+  {n:"Megane E-Tech", img:"img/megane/megane-04.webp", href:"#megane", pos:"50% 55%", t:"100% eléctrico", shape:2, c:"#8a9097", l:"Eléctrico, silencioso y con cabina de dos pantallas."},
   {n:"Kwid", t:"Gasolina", shape:0, c:"#ff5a3c", l:"Tu primer carro nuevo, fácil de parquear y de mantener."},
   {n:"Logan", t:"Gasolina", shape:1, c:"#5b6b73", l:"Sedán amplio, con baúl grande, para el trabajo y la familia."},
   {n:"Stepway", t:"Gasolina", shape:2, c:"#c8442c", l:"Más altura y estilo aventurero para la ciudad y el destapado."},
-  {n:"Duster", t:"Gasolina", shape:3, c:"#0f3b4a", l:"La SUV hecha en Colombia que conoce nuestras carreteras."},
-  {n:"Duster Hybrid E-Tech 4x4", t:"Híbrida", shape:3, c:"#2f7f6f", l:"150 hp, tracción 4x4 y menos consumo para tus viajes."},
-  {n:"Arkana E-Tech Hybrid", t:"Híbrida", shape:2, c:"#9ea3a8", l:"SUV coupé deportiva de 140 hp, en cinco colores."},
-  {n:"Koleos", t:"Híbrida o 4x4", shape:4, c:"#5b6b73", l:"SUV grande con tres pantallas de 12,3\" y sillas ventiladas."},
+  {n:"Duster", img:"img/duster/duster-iconic-02.webp", pos:"40% 60%", t:"Gasolina", shape:3, c:"#0f3b4a", l:"La SUV hecha en Colombia que conoce nuestras carreteras."},
+  {n:"Duster Hybrid E-Tech 4x4", img:"img/duster-hibrida-frente-lado-sala.webp", href:"#duster-hibrida", pos:"50% 65%", t:"Híbrida", shape:3, c:"#2f7f6f", l:"150 hp, tracción 4x4 y menos consumo para tus viajes."},
+  {n:"Arkana E-Tech Hybrid", img:"img/arkana/arkana-03.webp", href:"#arkana", pos:"50% 60%", t:"Híbrida", shape:2, c:"#9ea3a8", l:"SUV coupé deportiva de 140 hp, en cinco colores."},
+  {n:"Koleos", img:"img/koleos/koleos-16.webp", href:"#koleos", pos:"60% 70%", t:"Híbrida o 4x4", shape:4, c:"#5b6b73", l:"SUV grande con tres pantallas de 12,3\" y sillas ventiladas."},
   {n:"Filante", t:"Full híbrida", shape:4, c:"#0a2c38", l:"Lo más alto de la gama: 250 hp, lujo y silencio."}
 ];
 
@@ -212,7 +216,7 @@ const waIcon = document.querySelector(".float svg").outerHTML;
 
 document.getElementById("grid").innerHTML = cars.map(c=>`
   <article class="car">
-    <div class="art">${art(c.shape, c.c)}</div>
+    ${c.img ? (c.href ? `<a class="photo" href="${c.href}"><img src="${c.img}" alt="Renault ${esc(c.n)}, foto real" loading="lazy" decoding="async" style="object-position:${c.pos||"center"}"><b>Ver fotos y colores</b></a>` : `<div class="photo"><img src="${c.img}" alt="Renault ${esc(c.n)}, foto real" loading="lazy" decoding="async" style="object-position:${c.pos||"center"}"></div>`) : `<div class="art">${art(c.shape, c.c)}</div>`}
     <span class="tag">${esc(c.t)}</span>
     <h3>${esc(c.n)}</h3>
     <p>${esc(c.l)}</p>
