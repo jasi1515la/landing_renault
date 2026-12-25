@@ -214,7 +214,7 @@ const art = (i,c) => {
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const waIcon = document.querySelector(".float svg").outerHTML;
 
-document.getElementById("grid").innerHTML = cars.map(c=>`
+document.getElementById("grid").innerHTML = [...cars].sort((a,b)=>(b.img?1:0)-(a.img?1:0)).map(c=>`
   <article class="car">
     ${c.img ? (c.href ? `<a class="photo" href="${c.href}"><img src="${c.img}" alt="Renault ${esc(c.n)}, foto real" loading="lazy" decoding="async" style="object-position:${c.pos||"center"}"><b>Ver fotos y colores</b></a>` : `<div class="photo"><img src="${c.img}" alt="Renault ${esc(c.n)}, foto real" loading="lazy" decoding="async" style="object-position:${c.pos||"center"}"></div>`) : `<div class="art">${art(c.shape, c.c)}</div>`}
     <span class="tag">${esc(c.t)}</span>
