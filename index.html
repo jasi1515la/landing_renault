@@ -89,6 +89,31 @@ footer p+p{margin-top:6px}
 .float{position:fixed;right:16px;bottom:16px;z-index:9;display:flex;align-items:center;gap:8px;min-height:56px;padding:0 20px 0 16px;border-radius:999px;background:var(--wa);color:#063b1d;font:700 16px Inter;text-decoration:none;box-shadow:0 10px 26px rgba(0,0,0,.5)}
 .float svg{width:26px;height:26px}
 @media(max-width:480px){.float span{display:none}.float{padding:0;width:58px;justify-content:center}}
+
+/* Detalles premium */
+section{position:relative;padding-block:76px}
+section::before{content:"";position:absolute;top:0;left:50%;width:min(64%,560px);height:1px;transform:translateX(-50%);background:linear-gradient(90deg,transparent,rgba(201,164,92,.45),transparent)}
+.final::before{display:none}
+.head{margin-bottom:36px}
+.head h2{text-wrap:balance}
+.head p{text-wrap:pretty}
+.car:active{transform:translateY(-1px) scale(.995)}
+.car:hover{box-shadow:0 18px 40px rgba(0,0,0,.45),0 0 0 1px rgba(201,164,92,.25)}
+.mosaic .t:hover{outline-color:rgba(230,204,143,.6)}
+.ark .sw button:hover{border-color:rgba(201,164,92,.6)}
+.ark .sw button[aria-pressed=true]{background:linear-gradient(180deg,rgba(201,164,92,.16),rgba(201,164,92,.05));color:#fff6e3;box-shadow:0 0 0 1px var(--acc) inset,0 6px 18px rgba(201,164,92,.15)}
+.ark .sw button[aria-pressed=true] i{box-shadow:0 0 0 2px #0a0a0c,0 0 0 3px var(--acc)}
+.strip::-webkit-scrollbar{height:6px}.strip::-webkit-scrollbar-thumb{background:#3a352c;border-radius:9px}
+.strip img,.car .photo img,.mosaic img{opacity:0;transition:opacity .6s ease,transform .6s}
+.strip img.ok,.car .photo img.ok,.mosaic img.ok{opacity:1}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}.strip img,.car .photo img,.mosaic img{opacity:1}}
+.btn:active{transform:translateY(0) scale(.98)}
+footer{text-align:center;position:relative;padding-top:34px}
+footer::before{content:"";display:block;width:64px;height:1px;margin:0 auto 18px;background:linear-gradient(90deg,transparent,var(--acc),transparent)}
+footer p{max-width:46em;margin-inline:auto;letter-spacing:.01em}
+@media(max-width:600px){section{padding-block:60px}}
 </style>
 </head>
 <body>
@@ -355,6 +380,16 @@ function setWa(){
   });
 }
 setWa();
+
+// Detalles premium: aparición suave al hacer scroll y fotos que cargan sin saltos
+const markImg = img => { if (img.complete && img.naturalWidth) img.classList.add("ok"); else img.addEventListener("load", () => img.classList.add("ok"), {once:true}); img.addEventListener("error", () => img.classList.add("ok"), {once:true}); };
+document.querySelectorAll(".strip img, .car .photo img, .mosaic img").forEach(markImg);
+new MutationObserver(ms => ms.forEach(m => m.addedNodes.forEach(n => { if (n.nodeType === 1) (n.matches("img") ? [n] : n.querySelectorAll("img")).forEach(markImg); }))).observe(document.body, {childList:true, subtree:true});
+const revealEls = document.querySelectorAll("section .head, .car, .ark .sw, .strip, .easy .row > div, .final h2, .final p");
+if ("IntersectionObserver" in window) {
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), {rootMargin:"0px 0px -8% 0px", threshold:.08});
+  revealEls.forEach(el => { el.classList.add("reveal"); io.observe(el); });
+}
 }
 </script>
 </body>
