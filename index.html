@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tu Renault 0 km con asesoría personal</title>
-<meta name="claude:search" content="Página de aterrizaje corta y vendedora, en español, para un asesor que vende carros Renault nuevos en Colombia. El visitante ve fotos reales de la Duster híbrida de la Arkana y la Koleos por colores y del Megane E-Tech en el concesionario, los modelos con una frase cada uno y escribe al asesor por WhatsApp para cotizar o pedir crédito, con botones de WhatsApp repetidos y uno flotante. Diseño de afiche con un carro ilustrado al atardecer, azul petróleo y coral.">
+<meta name="claude:search" content="Página de aterrizaje corta y vendedora, en español, para un asesor que vende carros Renault nuevos en Colombia. El visitante agenda una cita por WhatsApp y ve fotos reales de la Duster híbrida de la Arkana y la Koleos por colores y del Megane E-Tech en el concesionario, los modelos con una frase cada uno y escribe al asesor por WhatsApp para cotizar o pedir crédito, con botones de WhatsApp repetidos y uno flotante. Diseño de afiche con un carro ilustrado al atardecer, azul petróleo y coral.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -46,6 +46,8 @@ section{padding-block:56px}
 .car .btn{margin-top:auto}
 .gal{background:var(--deep);color:#fff}
 .gal .head p{color:#cfe3ea}
+.gal.ark .sw button{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.3)}
+.gal.ark .strip figcaption{color:#cfe3ea}
 .strip{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}
 .strip figure{flex:0 0 min(78%,340px);margin:0;scroll-snap-align:start}
 .strip figure.wide{flex-basis:min(92%,520px)}
@@ -120,19 +122,15 @@ footer p+p{margin-top:6px}
 </div></div>
 
 <section id="modelos"><div class="wrap">
-  <div class="head"><h2>¿Cuál te imaginas en tu garaje?</h2><p>Toca el que te guste y escríbeme. Te cuento versiones, colores y cómo pagarlo.</p></div>
+  <div class="head"><h2>¿Cuál te imaginas en tu garaje?</h2><p>Toca el que te guste y escríbeme. Te cuento versiones, colores y cómo pagarlo, y agendamos tu cita.</p></div>
   <div class="grid" id="grid"></div>
 </div></section>
 
-<section class="gal" id="duster-hibrida"><div class="wrap">
-  <div class="head"><h2>La Duster Hybrid E-Tech 4x4, en persona</h2><p>Fotos reales tomadas en el concesionario. 150 hp, tracción 4x4 y menos consumo.</p></div>
-  <div class="strip">
-    <figure><img src="img/duster-hibrida-frente-sala.webp" alt="Renault Duster Hybrid E-Tech 4x4 verde, vista de frente en la sala de exhibición" loading="lazy" decoding="async"><figcaption>De frente, en la sala</figcaption></figure>
-    <figure><img src="img/duster-hibrida-frente-lado-sala.webp" alt="Renault Duster Hybrid E-Tech 4x4 verde, vista de tres cuartos en la sala de exhibición" loading="lazy" decoding="async"><figcaption>Lista para estrenar</figcaption></figure>
-    <figure class="wide"><img src="img/duster-hibrida-lateral-sala.webp" alt="Renault Duster Hybrid E-Tech 4x4 verde, vista de lado en la sala de exhibición" loading="lazy" decoding="async"><figcaption>Así se ve de lado</figcaption></figure>
-    <figure><img src="img/duster-hibrida-frente-caribe-motor.webp" alt="Renault Duster Hybrid E-Tech 4x4 gris frente al concesionario Caribe Motor" loading="lazy" decoding="async"><figcaption>Gris, frente a Caribe Motor</figcaption></figure>
-  </div>
-  <p class="center" style="margin-top:22px"><a class="btn wa" data-model="Duster Hybrid E-Tech 4x4" href="#contacto"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.6-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg>Quiero verla en persona</a></p>
+<section class="gal ark" id="duster-hibrida"><div class="wrap">
+  <div class="head"><h2>Duster Hybrid E-Tech 4x4: elige tu color</h2><p>150 hp, tracción 4x4 y menos consumo. Fotos reales tomadas en el concesionario.</p></div>
+  <div class="sw" id="dusSw" role="group" aria-label="Colores de la Duster híbrida"></div>
+  <div class="strip" id="dusStrip"></div>
+  <p class="center" style="margin-top:22px"><a class="btn wa" id="dusBtn" data-model="Duster Hybrid E-Tech 4x4" href="#contacto"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.6-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg>Agenda tu cita para verla</a></p>
 </div></section>
 
 <section class="ark" id="arkana"><div class="wrap">
@@ -161,7 +159,7 @@ footer p+p{margin-top:6px}
 <section class="easy"><div class="wrap">
   <div class="head"><h2>Sacar tu carro a crédito es más fácil de lo que crees</h2></div>
   <div class="row">
-    <div><b>1</b><h3>Me escribes</h3><p>El carro que te gusta y cuánto quieres pagar al mes.</p></div>
+    <div><b>1</b><h3>Me escribes</h3><p>El carro que te gusta y cuánto quieres pagar al mes. Agendamos tu cita.</p></div>
     <div><b>2</b><h3>Revisamos opciones</h3><p>Te digo qué financiación hay y qué papeles necesitas.</p></div>
     <div><b>3</b><h3>Lo estrenas</h3><p>Con tu crédito aprobado, cerramos y sales manejando.</p></div>
   </div>
@@ -171,9 +169,9 @@ footer p+p{margin-top:6px}
 
 <section id="contacto" class="final"><div class="wrap">
   <h2>Tu próximo carro está a un mensaje</h2>
-  <p>Escríbeme ahora y empecemos. Respondo personalmente.</p>
-  <a class="btn wa" href="#contacto"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.6-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg>Escribir por WhatsApp</a>
-  <p class="who" id="finalWho">Leidy Agudelo · WhatsApp +57 324 406 8281 · Caribe Motor CC Arkadia, Medellín</p>
+  <p>Atiendo con cita previa. Escríbeme por WhatsApp y agendamos el día y la hora para que vengas a conocer tu carro.</p>
+  <a class="btn wa" href="#contacto"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.6-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg>Agendar mi cita por WhatsApp</a>
+  <p class="who" id="finalWho">Leidy Agudelo · WhatsApp +57 324 406 8281 · Caribe Motor CC Arkadia, Medellín · Atención con cita previa</p>
 </div></section>
 
 <footer><div class="wrap">
@@ -231,6 +229,19 @@ document.getElementById("grid").innerHTML = cars.map(c=>`
   </article>`).join("");
 
 
+const dus = [{"n": "Verde Cedro", "c": "#4f6b63", "f": [["frente-sala", "de frente"], ["frente-lado-sala", "de tres cuartos"], ["lateral-sala", "de lado"], ["13", "por detrás"]]}, {"n": "Gris Austral", "c": "#6e7378", "f": [["frente-caribe-motor", "de frente, frente a Caribe Motor"], ["08", "por detrás"], ["09", "con el baúl abierto"]]}, {"n": "Beige Arena", "c": "#c9bfae", "f": [["10", "de lado"]]}];
+const dusSw = document.getElementById("dusSw"), dusStrip = document.getElementById("dusStrip"), dusBtn = document.getElementById("dusBtn");
+dusSw.innerHTML = dus.map((g,i)=>`<button type="button" data-i="${i}" aria-pressed="${i===0}"><i style="background:${g.c}"></i>${esc(g.n)}</button>`).join("");
+const showDus = i => {
+  const g = dus[i];
+  dusStrip.innerHTML = g.f.map(([f,v])=>`<figure><img src="img/duster-hibrida-${f}.webp" alt="Renault Duster Hybrid E-Tech 4x4 color ${esc(g.n)}, ${esc(v)}" loading="lazy" decoding="async"><figcaption>${esc(g.n)}, ${esc(v)}</figcaption></figure>`).join("");
+  dusStrip.scrollTo({left:0});
+  dusBtn.dataset.model = "Duster Hybrid E-Tech 4x4 color " + g.n;
+  dusSw.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b.dataset.i == i));
+};
+dusSw.addEventListener("click", e => { const b = e.target.closest("button"); if (b) { showDus(+b.dataset.i); setWa(); } });
+showDus(0);
+
 const ark = [{"id": "gris-mate", "n": "Gris mate", "c": "#9ea3a8", "f": ["01", "15", "06"]}, {"id": "blanco", "n": "Blanco", "c": "#f2f3f4", "f": ["09", "02", "04", "19", "24"]}, {"id": "rojo", "n": "Rojo", "c": "#d1261f", "f": ["03", "05", "12", "25"]}, {"id": "azul", "n": "Azul", "c": "#1f2f6e", "f": ["10", "07", "13"]}, {"id": "gris-oscuro", "n": "Gris oscuro", "c": "#5a5f66", "f": ["14", "11", "08", "17", "21", "28", "29", "30"]}];
 const arkSw = document.getElementById("arkSw"), arkStrip = document.getElementById("arkStrip"), arkBtn = document.getElementById("arkBtn");
 arkSw.innerHTML = ark.map((g,i)=>`<button type="button" data-i="${i}" aria-pressed="${i===0}"><i style="background:${g.c}"></i>${esc(g.n)}</button>`).join("");
@@ -273,14 +284,14 @@ const set = (id, v) => { const el = document.getElementById(id); if (el) el.text
 const num = CONFIG.whatsapp.replace(/\D/g, "");
 const waTxt = num.length === 12 ? `+${num.slice(0,2)} ${num.slice(2,5)} ${num.slice(5,8)} ${num.slice(8)}` : "+" + num;
 set("heroWho", `${CONFIG.nombre} · Asesoría comercial Renault · ${CONFIG.concesionario}, ${CONFIG.ciudad}`);
-set("finalWho", `${CONFIG.nombre} · WhatsApp ${waTxt} · ${CONFIG.concesionario}, ${CONFIG.ciudad}${CONFIG.horario ? " · " + CONFIG.horario : ""}`);
+set("finalWho", `${CONFIG.nombre} · WhatsApp ${waTxt} · ${CONFIG.concesionario}, ${CONFIG.ciudad} · Atención con cita previa`);
 function setWa(){
   if (!num) return;
   document.querySelectorAll("a.wa").forEach(a => {
     const m = a.dataset.model, intent = a.dataset.intent;
-    let txt = "Hola Leidy, vi tu página y quiero información sobre un carro nuevo.";
-    if (m) txt = `Hola Leidy, vi tu página y quiero el ${m}. ¿Me das precio y opciones de pago?`;
-    else if (intent === "credito") txt = "Hola Leidy, vi tu página y quiero saber cómo sacar mi carro nuevo a crédito.";
+    let txt = "Hola Leidy, quiero agendar una cita para ver un Renault.";
+    if (m) txt = `Hola Leidy, me interesa: ${m}. Quiero agendar una cita para verlo y conocer precio y opciones de pago.`;
+    else if (intent === "credito") txt = "Hola Leidy, quiero agendar una cita para revisar el crédito de mi carro nuevo.";
     a.href = `https://wa.me/${num}?text=${encodeURIComponent(txt)}`;
     a.target = "_blank"; a.rel = "noopener";
   });
